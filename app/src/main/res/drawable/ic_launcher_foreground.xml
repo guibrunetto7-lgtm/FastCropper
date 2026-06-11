@@ -1,0 +1,88 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Crop frame / moldura de recorte -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,36 L30,30 L36,30 L36,33 L33,33 L33,36 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,30 L78,30 L78,36 L75,36 L75,33 L72,33 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,72 L33,72 L33,75 L36,75 L36,78 L30,78 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,75 L75,75 L75,72 L78,72 L78,78 L72,78 Z" />
+
+    <!-- Dashed lines / linhas tracejadas do crop -->
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M39,30 L42,30 L42,33 L39,33 Z" />
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M48,30 L52,30 L52,33 L48,33 Z" />
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M56,30 L60,30 L60,33 L56,33 Z" />
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M66,30 L69,30 L69,33 L66,33 Z" />
+
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M39,75 L42,75 L42,78 L39,78 Z" />
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M48,75 L52,75 L52,78 L48,78 Z" />
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M56,75 L60,75 L60,78 L56,78 Z" />
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M66,75 L69,75 L69,78 L66,78 Z" />
+
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M30,39 L33,39 L33,42 L30,42 Z" />
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M30,48 L33,48 L33,52 L30,52 Z" />
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M30,56 L33,56 L33,60 L30,60 Z" />
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M30,66 L33,66 L33,69 L30,69 Z" />
+
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M75,39 L78,39 L78,42 L75,42 Z" />
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M75,48 L78,48 L78,52 L75,52 Z" />
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M75,56 L78,56 L78,60 L75,60 Z" />
+    <path
+        android:fillColor="#AAFFFFFF"
+        android:pathData="M75,66 L78,66 L78,69 L75,69 Z" />
+
+    <!-- Image icon inside / ícone de imagem dentro -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,45 L68,45 L68,67 L40,67 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:fillAlpha="0.15" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,63 L48,53 L53,59 L60,50 L68,63 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,52 A3,3 0 1,1 47.01,52 Z" />
+
+</vector>
